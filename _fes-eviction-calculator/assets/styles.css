@@ -1,0 +1,75 @@
+/* === Eviction Cost Calculator Styles === */
+#eviction-calculator-form {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  font-family: sans-serif;
+}
+
+#eviction-calculator-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+#eviction-calculator-form select,
+#eviction-calculator-form input[type="text"],
+#eviction-calculator-form input[type="number"],
+#eviction-calculator-form input[type="checkbox"] {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+#eviction-calculator-form fieldset {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+#eviction-calculator-form fieldset legend {
+  font-weight: 600;
+  padding: 0 0.5rem;
+}
+
+#eviction-calculator-form input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+#eviction-calculator-form button[type="submit"] {
+  background-color: #0073aa;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#eviction-calculator-form button[type="submit"]:hover {
+  background-color: #005b8f;
+}
+
+#eviction-cost-result > .calc-result {
+  max-width: 600px;
+  margin: 2rem auto;
+  background-color: #e7f5e9;
+  border: 1px solid #a6d8b8;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: #155724;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}

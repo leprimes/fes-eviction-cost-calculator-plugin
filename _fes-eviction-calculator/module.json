@@ -1,0 +1,7 @@
+{
+  "slug": "fes-eviction-calculator",
+  "name": "Eviction Cost Calculator",
+  "description": "Estimate eviction costs by county, case type, and add-ons.",
+  "main": "fes-eviction-calculator.php",
+  "version": "1.0.0"
+}
